@@ -1,0 +1,6 @@
+P07A_Linear_Separation.py
+pip install numpy matplotlib
+
+P07B_Hopfield_Associative_Memory.py
+Packages: None
+

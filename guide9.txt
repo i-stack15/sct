@@ -1,0 +1,6 @@
+P09A_Fuzzy_Logic_String_Ratios.py
+pip install fuzzywuzzy python-Levenshtein
+
+P09B_Fuzzy_Logic_Tipping_Problem.py
+pip install numpy scikit-fuzzy matplotlib
+

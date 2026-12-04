@@ -1,0 +1,6 @@
+P05A_Hopfield_Network.py
+Packages: None
+
+P05B_Radial_Basis_Function_Network.py
+pip install numpy scipy matplotlib
+

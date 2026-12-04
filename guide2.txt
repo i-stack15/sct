@@ -1,0 +1,6 @@
+P02A_McCulloch_Pitts_AND_NOT.py
+Packages: None
+
+P02B_McCulloch_Pitts_XOR.py
+Packages: None
+

@@ -1,0 +1,6 @@
+P06A_Kohonen_Self_Organizing_Map.py
+pip install minisom matplotlib
+
+P06B_Adaptive_Resonance_Theory_ART1.py
+Packages: None
+

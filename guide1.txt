@@ -1,0 +1,6 @@
+P01A_Simple_Linear_Neural_Network.py
+Packages: None
+
+P01B_Binary_Bipolar_Sigmoid_Numerical.py
+Packages: None
+

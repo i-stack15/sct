@@ -1,0 +1,112 @@
+
+
+ 1
+1. P01A_Simple_Linear_Neural_Network.py
+    1A: Simple linear neural network model.
+   Packages: None.
+
+2. P01B_Binary_Bipolar_Sigmoid_Numerical.py
+    1B: Weighted net input with binary and bipolar sigmoid
+   functions, including the numerical values and bias example.
+   Packages: None.
+
+ 2
+3. P02A_McCulloch_Pitts_AND_NOT.py
+    2A: AND-NOT logic using a McCulloch-Pitts neuron.
+   Packages: None.
+
+4. P02B_McCulloch_Pitts_XOR.py
+    2B: XOR logic using a network of threshold neurons.
+   Packages: None.
+
+ 3
+5. P03A_Hebbian_Learning_Rule.py
+    3A: Hebb's learning rule using the two bipolar patterns
+   shown in the manual.
+   Packages: None.
+
+6. P03B_Delta_Rule.py
+    3B: Supervised delta-rule weight adjustment.
+   Packages: None.
+
+ 4
+7. P04A_Backpropagation_Algorithm.py
+    4A: Forward pass, error calculation and one backpropagation
+   weight update for the network values shown in the manual.
+   Packages: None.
+
+8. P04B_Error_Backpropagation_Algorithm.py
+    4B: Error backpropagation through a two-layer tanh network.
+   Packages: None.
+
+ 5
+9. P05A_Hopfield_Network.py
+    5A: Hopfield network storage and recall of bipolar patterns.
+   Packages: None.
+
+10. P05B_Radial_Basis_Function_Network.py
+     5B: Gaussian radial basis function network training,
+    prediction and plot.
+    Packages: numpy, scipy, matplotlib.
+
+ 6
+11. P06A_Kohonen_Self_Organizing_Map.py
+     6A: Kohonen self-organizing map using the sample data
+    printed in the manual.
+    Packages: minisom, matplotlib.
+
+12. P06B_Adaptive_Resonance_Theory_ART1.py
+     6B: Basic ART-1 clustering for binary input patterns.
+    Packages: None.
+    IMPORTANT: The manual's contents page lists Adaptive Resonance
+    Theory as  6B, but the supplied 61 pages do not contain
+    its program or detailed  write-up. This file is therefore
+    a basic standalone ART-1 implementation added to cover the listed
+     title; it is not copied from the manual.
+
+ 7
+13. P07A_Linear_Separation.py
+     7A: Visualizes candidate separating lines for the
+    orange and lemon sample points.
+    Packages: numpy, matplotlib.
+
+14. P07B_Hopfield_Associative_Memory.py
+     7B: Stores bipolar patterns and recalls patterns from
+    noisy inputs using associative memory.
+    Packages: None.
+
+ 8
+15. P08A_Membership_Operators_In_Not_In.py
+     8A: Demonstrates the in and not in membership operators.
+    Packages: None.
+
+16. P08B_Identity_Operators_Is_Is_Not.py
+     8B: Demonstrates is and is not identity operators.
+    Packages: None.
+
+ 9
+17. P09A_Fuzzy_Logic_String_Ratios.py
+     9A: FuzzyWuzzy string similarity ratios and best-match
+    extraction.
+    Packages: fuzzywuzzy. python-Levenshtein is an optional speed-up.
+
+18. P09B_Fuzzy_Logic_Tipping_Problem.py
+     9B: Fuzzy-logic restaurant tipping controller.
+    Packages: numpy, scikit-fuzzy, matplotlib.
+
+ 10
+19. P10A_Simple_Genetic_Algorithm.py
+     10A: Genetic algorithm that evolves a string toward the
+    target phrase used in the manual.
+    Packages: None.
+
+20. P10B_City_Fitness_Genetic_Algorithm.py
+     10B: City and Fitness classes with a genetic algorithm
+    for the travelling salesperson route problem.
+    Packages: numpy, pandas, matplotlib.
+
+INSTALL ALL THIRD-PARTY PACKAGES
+--------------------------------
+Run this command if you want to install all external dependencies:
+    python -m pip install numpy scipy matplotlib minisom fuzzywuzzy python-Levenshtein scikit-fuzzy pandas
+
